@@ -6,7 +6,9 @@
         ":semanticCommits"
         ],
     "timezone": "Europe/Amsterdam",
-    "dependencyDashboard": true,
+    "dependencyDashboard": {
+        "enabled": true
+    },
     "rebaseWhen": "behind-base-branch",
     "lockFileMaintenance": {
         "enabled": true
